@@ -123,7 +123,7 @@ These can be visualized in:
 
 ## Example Scenario
 
-Dataset: 1658 images captured in a plain white indoor corridor
+[Dataset: 1658 images captured in a plain white indoor corridor](https://drive.google.com/file/d/1iC1NMSPx7gD7Oz1oJ5o-8Uqb7irj0nG8/view?usp=sharing)
 
 Results:
 
